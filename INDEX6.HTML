@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>JavaScript Interactive Elements Demo</h1>
+
+    <!-- Light/Dark Mode Toggle -->
+    <section>
+        <button id="modeToggle">Toggle Light/Dark Mode</button>
+    </section>
+
+    <!-- Counter Game -->
+    <section>
+        <h2>Counter Game</h2>
+        <button id="counterBtn">Increase Counter</button>
+        <span id="counterValue">0</span>
+    </section>
+
+    <!-- Collapsible FAQ Section -->
+    <section>
+        <h2>FAQ</h2>
+        <div class="faq">
+            <button class="faq-question">What is JavaScript?</button>
+            <div class="faq-answer">JavaScript is a programming language for the web.</div>
+        </div>
+        <div class="faq">
+            <button class="faq-question">What is DOM?</button>
+            <div class="faq-answer">DOM stands for Document Object Model.</div>
+        </div>
+    </section>
+
+    <!-- Simple Dropdown Menu -->
+    <section>
+        <h2>Dropdown Menu</h2>
+        <div class="dropdown">
+            <button id="dropdownBtn">Show Options</button>
+            <ul id="dropdownMenu" class="hidden">
+                <li>Option 1</li>
+                <li>Option 2</li>
+                <li>Option 3</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Tabbed Interface -->
+    <section>
+        <h2>Tabbed Interface</h2>
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="tab1">Tab 1</button>
+            <button class="tab-btn" data-tab="tab2">Tab 2</button>
+        </div>
+        <div class="tab-content" id="tab1">Content for Tab 1</div>
+        <div class="tab-content hidden" id="tab2">Content for Tab 2</div>
+    </section>
+
+    <!-- Form Validation -->
+    <section>
+        <h2>Sign Up Form</h2>
+        <form id="signupForm" novalidate>
+            <label>
+                Name:
+                <input type="text" id="name" name="name">
+                <span class="error" id="nameError"></span>
+            </label><br>
+            <label>
+                Email:
+                <input type="email" id="email" name="email">
+                <span class="error" id="emailError"></span>
+            </label><br>
+            <label>
+                Password:
+                <input type="password" id="password" name="password">
+                <span class="error" id="passwordError"></span>
+            </label><br>
+            <button type="submit">Sign Up</button>
+            <span class="success" id="formSuccess"></span>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
